@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "userId": "6226c521-b897-4f2f-bc0c-979822b5854f",
+      "name": "Aditi",
+      "email": "aditi@example.com",
+      "createdAt": "2026-01-17T08:01:02.639Z"
+    }
+  ],
+  "todos": []
+}
